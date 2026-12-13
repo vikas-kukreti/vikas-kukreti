@@ -1,9 +1,7 @@
 <a href="https://vikassh.com/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-light.png">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.gif">
-    <img src="./assets/banner-light.gif" width="100%" alt="Vikas Kukreti — Software Engineer. A day in my life, from coding and reading to hiking and relaxing in the grass.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" width="100%" alt="Vikas Kukreti — Software Engineer. A day in my life, from coding and reading to hiking and relaxing in the grass.">
   </picture>
 </a>
 
