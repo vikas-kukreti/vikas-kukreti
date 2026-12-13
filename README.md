@@ -6,9 +6,9 @@
 </a>
 
 <p align="center">
-  <a href="https://vikassh.com/"><img width="32%" src="./assets/website-key.png" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/vikas-kukreti"><img width="32%" src="./assets/linkedin-key.png" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/vikas-kukreti/"><img width="32%" src="./assets/leetcode-key.png" alt="LeetCode"></a>
+  <a href="https://vikassh.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/website-dark.svg"><img width="33%" src="./assets/website-light.svg" alt="Website"></picture></a><a
+  href="https://www.linkedin.com/in/vikas-kukreti"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img width="33%" src="./assets/linkedin-light.svg" alt="LinkedIn"></picture></a><a
+  href="https://leetcode.com/u/vikas-kukreti/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/leetcode-dark.svg"><img width="33%" src="./assets/leetcode-light.svg" alt="LeetCode"></picture></a>
 </p>
 
 ## <img src="./assets/slash.png" width="20" alt=""> About
