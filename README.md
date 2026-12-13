@@ -21,15 +21,12 @@ I also care deeply about setting a high bar for engineering excellence. Lately, 
 
 ## <img src="./assets/slash.png" width="20" alt=""> Tech stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="./assets/logos/python.png" width="20" alt="">&nbsp;Python  <img src="./assets/logos/typescript.png" width="20" alt="">&nbsp;TypeScript  <img src="./assets/logos/javascript.png" width="20" alt="">&nbsp;JavaScript |
-| **Backend** | <img src="./assets/logos/fastapi.png" width="20" alt="">&nbsp;FastAPI  <img src="./assets/logos/django.png" width="20" alt="">&nbsp;Django  <img src="./assets/logos/node-js.png" width="20" alt="">&nbsp;Node.js  <img src="./assets/logos/websockets.png" width="20" alt="">&nbsp;WebSockets |
-| **Data & Pipelines** | <img src="./assets/logos/postgresql.png" width="20" alt="">&nbsp;PostgreSQL  <img src="./assets/logos/redis.png" width="20" alt="">&nbsp;Redis  <img src="./assets/logos/mongodb.png" width="20" alt="">&nbsp;MongoDB  <img src="./assets/logos/celery.png" width="20" alt="">&nbsp;Celery  <img src="./assets/logos/databricks.png" width="20" alt="">&nbsp;Databricks |
-| **Web & Mobile** | <img src="./assets/logos/react.png" width="20" alt="">&nbsp;React  <img src="./assets/logos/next-js.png" width="20" alt="">&nbsp;Next.js  <img src="./assets/logos/react-native.png" width="20" alt="">&nbsp;React&nbsp;Native  <img src="./assets/logos/kotlin-android.png" width="20" alt="">&nbsp;Kotlin&nbsp;(Android) |
-| **Cloud & Tooling** | <img src="./assets/logos/aws.png" width="20" alt="">&nbsp;AWS  <img src="./assets/logos/docker.png" width="20" alt="">&nbsp;Docker  <img src="./assets/logos/ci-cd.png" width="20" alt="">&nbsp;CI/CD  <img src="./assets/logos/sentry.png" width="20" alt="">&nbsp;Sentry  <img src="./assets/logos/maestro.png" width="20" alt="">&nbsp;Maestro |
-| **Applied AI** | <img src="./assets/logos/llms.png" width="20" alt="">&nbsp;LLMs  <img src="./assets/logos/mcp.png" width="20" alt="">&nbsp;MCP  <img src="./assets/logos/agentic-workflows.png" width="20" alt="">&nbsp;Agentic&nbsp;Workflows |
-| **Familiar With** | <img src="./assets/logos/go.png" width="20" alt="">&nbsp;Go  <img src="./assets/logos/java.png" width="20" alt="">&nbsp;Java  <img src="./assets/logos/cpp.png" width="20" alt="">&nbsp;C++  <img src="./assets/logos/kafka.png" width="20" alt="">&nbsp;Kafka  <img src="./assets/logos/kubernetes.png" width="20" alt="">&nbsp;Kubernetes |
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile-dark.svg">
+  <source media="(max-width: 767px)" srcset="./assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-desktop-dark.svg">
+  <img src="./assets/stack-desktop-light.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript. Backend: FastAPI, Django, Node.js, WebSockets. Data and pipelines: PostgreSQL, Redis, MongoDB, Celery, Databricks. Web and mobile: React, Next.js, React Native, Kotlin (Android). Cloud and tooling: AWS, Docker, CI/CD, Sentry, Maestro. Applied AI: LLMs, MCP, Agentic Workflows. Familiar with: Go, Java, C++, Kafka, Kubernetes.">
+</picture>
 
 ## <img src="./assets/slash.png" width="20" alt=""> Arcade
 
