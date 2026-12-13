@@ -6,10 +6,9 @@
 </a>
 
 <p align="center">
-  <a href="https://vikassh.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/website-dark.png"><img height="36" src="./assets/website-light.png" alt="Website"></picture></a>
-  <a href="https://www.linkedin.com/in/vikas-kukreti"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.png"><img height="36" src="./assets/linkedin-light.png" alt="LinkedIn"></picture></a>
-  <a href="https://vikassh.com/resume"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/resume-dark.png"><img height="36" src="./assets/resume-light.png" alt="Résumé"></picture></a>
-  <a href="https://vikassh.com/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.png"><img height="36" src="./assets/projects-light.png" alt="Projects"></picture></a>
+  <a href="https://vikassh.com/"><img width="32%" src="./assets/website-key.png" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/vikas-kukreti"><img width="32%" src="./assets/linkedin-key.png" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/vikas-kukreti/"><img width="32%" src="./assets/leetcode-key.png" alt="LeetCode"></a>
 </p>
 
 ## <img src="./assets/slash.png" width="20" alt=""> About
@@ -34,12 +33,12 @@ I also care deeply about setting a high bar for engineering excellence. Lately, 
 
 ## <img src="./assets/slash.png" width="20" alt=""> Arcade
 
-In seventh grade, I took a game apart. This time I built one. **[Play Snake](https://vikas-kukreti.github.io/react-snake-game/)** or [peek under the hood](https://github.com/vikas-kukreti/react-snake-game).
+**[Play GameHub](https://play.vikassh.com/)** with friends. Create a room, share the code, and play together in your browser.
 
-<a href="https://vikas-kukreti.github.io/react-snake-game/">
+<a href="https://play.vikassh.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.gif">
-    <img src="./assets/snake-light.gif" width="100%" alt="Play Snake in your browser">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gamehub-dark.gif">
+    <img src="./assets/gamehub-light.gif" width="100%" alt="Play GameHub — multiplayer browser games">
   </picture>
 </a>
 
@@ -67,4 +66,6 @@ print(eat("cherry"))
 
 ---
 
-I'm always happy to chat about distributed systems, scaling products, or interesting engineering roles. [Connect on LinkedIn ↗](https://www.linkedin.com/in/vikas-kukreti)
+I'm always happy to chat about distributed systems, scaling products, or interesting engineering roles.
+
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/vikas-kukreti) · [Résumé ↗](https://vikassh.com/resume) · [Projects ↗](https://vikassh.com/#projects)
