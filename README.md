@@ -42,28 +42,6 @@ I also care deeply about setting a high bar for engineering excellence. Lately, 
   </picture>
 </a>
 
-<details>
-<summary><strong>Bonus level: Can you spot the Python bug?</strong></summary>
-
-Two players start separate games. What does the second player see?
-
-```python
-def eat(fruit, basket=[]):
-    basket.append(fruit)
-    return basket
-
-eat("apple")
-print(eat("cherry"))
-```
-
-<details>
-<summary>Reveal the answer</summary>
-
-`['apple', 'cherry']`. Python creates the default list once, when it defines the function. Both players share a basket. Use `basket=None` and create a fresh list inside the function when `basket is None`.
-
-</details>
-</details>
-
 ---
 
 I'm always happy to chat about distributed systems, scaling products, or interesting engineering roles.
