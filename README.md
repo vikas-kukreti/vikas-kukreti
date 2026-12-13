@@ -1,7 +1,9 @@
 <a href="https://vikassh.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-    <img src="./assets/banner-light.png" width="100%" alt="Vikas Kukreti — Software Engineer. Distributed systems, web, and mobile.">
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/himalayas-dark.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/himalayas-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/himalayas-dark.gif">
+    <img src="./assets/himalayas-light.gif" width="100%" alt="Vikas Kukreti — Software Engineer. A pixel-art cabin overlooking the Himalayas.">
   </picture>
 </a>
 
