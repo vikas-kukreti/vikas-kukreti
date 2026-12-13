@@ -22,7 +22,8 @@ I also care deeply about setting a high bar for engineering excellence. Lately, 
 ## <img src="./assets/slash.svg" width="20" alt=""> Tech stack
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+  <source media="(max-width: 581px), (min-width: 768px) and (max-width: 869px)" srcset="./assets/stack-mobile.svg">
+  <source media="(max-width: 1134px)" srcset="./assets/stack-tablet.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-desktop-dark.svg">
   <img src="./assets/stack-desktop-light.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript. Backend: FastAPI, Django, Node.js, WebSockets. Data and pipelines: PostgreSQL, Redis, MongoDB, Celery, Databricks. Web and mobile: React, Next.js, React Native, Kotlin (Android). Cloud and tooling: AWS, Docker, CI/CD, Sentry, Maestro. Applied AI: LLMs, MCP, Agentic Workflows. Familiar with: Go, Java, C++, Kafka, Kubernetes.">
 </picture>
